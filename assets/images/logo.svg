@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" fill="none">
+  <!-- Brand Icon -->
+  <g transform="translate(0, 4)">
+    <rect width="32" height="32" rx="8" fill="#111827"/>
+    <path d="M9 10C9 8.34315 10.3431 7 12 7H20C21.6569 7 23 8.34315 23 10V12C23 13.6569 21.6569 15 20 15H13C11.3431 15 10 16.3431 10 18V22C10 23.6569 11.3431 25 13 25H20C21.6569 25 23 23.6569 23 22" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="21" cy="10" r="1.5" fill="#16A34A"/>
+    <circle cx="11" cy="22" r="1.5" fill="#16A34A"/>
+  </g>
+  <!-- Wordmark "Sofacation" -->
+  <text x="44" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#111827" letter-spacing="-0.03em">Sofacation</text>
+</svg>
